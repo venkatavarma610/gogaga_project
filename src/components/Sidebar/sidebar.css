@@ -1,0 +1,25 @@
+.sidebar {
+  width: 240px;
+  background: #0a2540;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 30px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.menu .active {
+  color: #4da3ff;
+}
